@@ -1,21 +1,21 @@
-/** Abdulla Khan — UI/UX, product and graphic design portfolio content.
+/** Abdulla Khan — UI/UX & Product Designer, AI Engineer and graphic designer portfolio content.
  * Truth rules: design explorations are labelled Concept; no invented
  * metrics, titles or employers. Updated 26 Dec 2026. */
 
 export const PERSONAL_INFO = {
   name: "Abdulla Khan",
   creditName: "Abdullah Khan Suri",
-  role: "Product Designer + AI Engineer · Graphic Designer",
+  role: "UI/UX & Product Designer + AI Engineer · Graphic Designer",
   location: "Bengaluru, India",
   headline: "Design with character — for products people trust.",
-  subheadline: "I'm Abdulla Khan, a Product & UI/UX Designer in Bengaluru with 2+ years of design experience. I design clear interfaces, thoughtful digital products — including AI products — and expressive graphics.",
-  availability: "Open to Product/UI-UX roles + freelance · Bengaluru on-site / remote elsewhere · Can join immediately",
+  subheadline: "I'm Abdulla Khan, a UI/UX & Product Designer in Bengaluru with 2+ years of design experience. I design clear interfaces, thoughtful digital products — including AI products — and expressive graphics.",
+  availability: "Open to UI/UX & Product Designer roles + freelance · Bengaluru on-site / remote elsewhere · Can join immediately",
   email: "abdullakhan9132@gmail.com",
   linkedin: "https://linkedin.com/in/abdulla-khan-suri",
   behance: "https://behance.net/abdullakhan68",
   resume: "/resume/Abdulla_Khan_Suri_Resume.pdf",
   meta: [
-    {label: "Role", value: "Product & UI/UX Designer"},
+    {label: "Role", value: "UI/UX & Product Designer"},
     {label: "Availability", value: "Open to roles + freelance"},
     {label: "Base", value: "Bengaluru, India (IST)"}
   ]
